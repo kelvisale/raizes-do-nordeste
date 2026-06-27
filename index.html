@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login - Raízes do Nordeste</title>
+<link rel="stylesheet" href="login.css">
+<script src="script.js"></script>
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <div class="logo">
+
+        <h1>Raízes do Nordeste</h1>
+
+        <p>Sabor e tradição</p>
+
+    </div>
+
+    <div class="input-group">
+
+        <label>Email</label>
+
+        <input
+        type="email"
+        id="email"
+        placeholder="Digite seu email">
+
+    </div>
+
+    <div class="input-group">
+
+        <label>Senha</label>
+
+        <input
+        type="password"
+        id="senha"
+        placeholder="Digite sua senha">
+
+    </div>
+
+    <button onclick="login()">
+    Entrar
+    </button>
+
+    <p id="mensagem"></p>
+
+    <div class="texto">
+        Sistema administrativo
+    </div>
+
+</div>
+
+<script>
+
+async function login(){
+
+    alert("Botão funcionando");
+
+    const email =
+    document.getElementById("email").value;
+
+    const senha =
+    document.getElementById("senha").value;
+
+    /* LOGIN DE DEMONSTRAÇÃO */
+
+    if(email == "demo@demo.com" && senha == "123456"){
+
+        alert("Login de demonstração realizado!");
+
+        window.location.href = "home.html";
+
+        return;
+
+    }
+
+    try{
+
+        const resposta = await fetch("api/login.php", {
+
+            method:"POST",
+
+            headers:{
+                "Content-Type":"application/json"
+            },
+
+            body: JSON.stringify({
+
+                email: email,
+                senha: senha
+
+            })
+
+        });
+
+        const dados = await resposta.json();
+
+        alert(dados.mensagem);
+
+        if(dados.mensagem == "Login realizado"){
+
+            window.location.href = "index.html";
+        }
+
+    }catch(erro){
+
+        alert("Erro no JavaScript");
+
+        console.log(erro);
+    }
+}
+
+</script>
+
+</body>
+</html>

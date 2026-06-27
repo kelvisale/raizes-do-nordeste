@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raízes do Nordeste</title>
+  <script src="https://kit.fontawesome.com/5f06be52f0.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🥘 Raízes do Nordeste</h1>
+    <p>
+      Sabores tradicionais nordestinos com café passado na hora,
+      cuscuz quentinho e aquele atendimento acolhedor.
+    </p>
+
+    <a href="https://contate.me/5561998534264" target="_blank" class="zap">
+      Pedir no WhatsApp
+    </a>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#cafes"><i class="fa-solid fa-mug-hot"></i>Cafés</a></li>
+
+      <li><a href="#sucos"><i class="fa-solid fa-glass-water"></i></i>Sucos</a></li>
+
+      <li><a href="#salgados"><i class="fa-solid fa-caret-up fa-2xl"></i>Salgados</a></li>
+
+      <li><a href="#bolos"> <i class="fa-solid fa-cake-candles"></i>Bolos</a></li>
+
+      <li><a href="#refri"><i class="fa-solid fa-bottle-water"></i>Refrigerantes</a></li>
+    </ul>
+  </nav>
+
+  <section id="cafes">
+    <h2 class="titulo">☕ Cafés</h2>
+
+    <div class="grid">
+      <div class="caixa">
+        <img src="imagens/cafe.png" class="produto-img">
+        <h3>☕ Café Tradicional</h3>
+        <p>Café passado na hora.</p>
+        <div class="preco">R$ 4,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Café Tradicional')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/cafe com leite.png" class="produto-img">
+        <h3>🥛 Café com Leite</h3>
+        <p>Cremoso e quentinho.</p>
+        <div class="preco">R$ 5,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Cafe com Leite')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/cappuccino.png" alt="cappuccino-img" class="produto-img">
+        <h3>🍫 Cappuccino</h3>
+        <p>Com chocolate e canela.</p>
+        <div class="preco">R$ 7,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('cappuccino')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/cafe gelado.png" alt="" class="produto-img">
+        <h3>☕ Café Gelado</h3>
+        <p>Refrescante e saboroso.</p>
+        <div class="preco">R$ 4,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Cafe gelado')">Adicionar ao Carrinho</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="sucos">
+    <h2 class="titulo">🍹 Sucos Naturais</h2>
+
+    <div class="grid">
+      <div class="caixa">
+        <img src="imagens/suco de laranja.png" alt="" class="produto-img" >
+        <h3>🍊 Suco de Laranja</h3>
+        <p>Natural e refrescante.</p>
+
+        <div class="preco">R$ 6,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Suco de Laranja')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/suco de abacaxi.png" alt="" class="produto-img" >
+        <h3>🍍 Suco de Abacaxi</h3>
+        <p>Feito com frutas frescas.</p>
+
+        <div class="preco">R$ 6,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Suco de Abacaxi')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/suco de morango.png" alt="" class="produto-img" >
+        <h3>🍓 Suco de Morango</h3>
+        <p>Sabor intenso e natural.</p>
+
+        <div class="preco">R$ 6,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Suco de Morango')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/suco de manga.png" alt="" class="produto-img" >
+        <h3>🥭 Suco de Manga</h3>
+        <p>Geladinho e delicioso.</p>
+
+        <div class="preco">R$ 6,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Suco de Manga')">Adicionar ao Carrinho</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="salgados">
+    <h2 class="titulo">🥟 Salgados</h2>
+
+    <div class="grid">
+      <div class="caixa">
+        <img src="imagens/pao de quiejo.png" alt="" class="produto-img" >
+        <h3>🥐 Pão de Queijo</h3>
+        <p>Quentinho e crocante.</p>
+
+        <div class="preco">R$ 5,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Pao de Queijo')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/coxinha.png" alt="" class="produto-img" >
+        <h3>🍗 Coxinha</h3>
+        <p>Recheada com frango.</p>
+        <div class="preco">R$ 6,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Coxinha')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/enroladinho.png" alt="" class="produto-img" >
+        <h3>🧀 Enroladinho</h3>
+        <p>Queijo e presunto.</p>
+
+        <div class="preco">R$ 5,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Enroladinho')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/cuscuz recheado.png" alt="#" class="produto-img" >
+        <h3>🌽 Cuscuz Recheado</h3>
+        <p>Com queijo coalho.</p>
+
+        <div class="preco">R$ 10,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Cuscuz Recheado')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/misto quente.png" alt="#" class="produto-img" >
+        <h3>🥪 Misto Quente</h3>
+        <p>Tradicional e saboroso.</p>
+
+        <div class="preco">R$ 8,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Misto Quente')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/Hanburguer artesanal.png" alt="" class="produto-img" >
+        <h3>🍔 Hambúrguer Artesanal</h3>
+        <p>Pão macio e carne especial.</p>
+        <div class="preco">R$ 22,00</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Hambúrguer Artesanal')">Adicionar ao Carrinho</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="bolos">
+    <h2 class="titulo">🍰 Bolos e Doces</h2>
+
+    <div class="grid">
+      <div class="caixa">
+        <img src="imagens/bolo de milho.png" alt="#" class="produto-img" >
+        <h3>🍰 Bolo de Milho</h3>
+        <p>Tradicional nordestino.</p>
+        <div class="preco">R$ 24,99</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Bolo de Milho')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/bolo de coco.png" alt="" class="produto-img" >
+        <h3>🥥 Bolo de Coco</h3>
+        <p>Molhadinho e macio.</p>
+        <div class="preco">R$ 29,99</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Bolo de Coco')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/bolo de chocolate.png" alt="#" class="produto-img" >
+        <h3>🍫 Bolo de Chocolate</h3>
+        <p>Com cobertura cremosa.</p>
+        <div class="preco">R$ 24,99</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Bolo de Chocolate')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/pudim.png" alt="#" class="produto-img" >
+        <h3>🍮 Pudim</h3>
+        <p>Leite condensado tradicional.</p>
+        <div class="preco">R$ 19,99</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Pudim')">Adicionar ao Carrinho</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="refri">
+    <h2 class="titulo">🥤 Refrigerantes</h2>
+
+    <div class="grid">
+      <div class="caixa">
+        <img src="imagens/coca-cola.png" alt="" class="produto-img" >
+        <h3>🥤 Coca-Cola</h3>
+        <p>Lata e garrafa.</p>
+        <div class="preco">R$ 6,99</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Coca-Cola')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/guaraná.png" alt="" class="produto-img" >
+        <h3>🥤 Guaraná</h3>
+        <p>Gelado e refrescante.</p>
+        <div class="preco">R$ 6,49</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Guaraná')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/fanta laranja.png" alt="" class="produto-img" >
+        <h3>🥤 Fanta</h3>
+        <p>Laranja.</p>
+        <div class="preco">R$ 6,99</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Fanta-Laranja')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/fanta uva.png" alt="" class="produto-img" >
+        <h3>🥤 Fanta</h3>
+        <p>Uva.</p>
+        <div class="preco">R$ 6,99</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Fanta-Uva')">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="caixa">
+        <img src="imagens/agua mineral.png  " alt="" class="produto-img" >
+        <h3>💧 Água Mineral</h3>
+        <p>Com ou sem gás.</p>
+        <div class="preco">R$ 3,99</div>
+        <button class="btn-carrinho" onclick="adicionarCarrinho('Água Mineral')">Adicionar ao Carrinho</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="imagem">
+    <a href="https://contate.me/5561998534264" target="_blank" >
+      <img src="imagens/emojin.png" alt="link-whatssap">
+    </a>
+
+  </div>
+
+  <footer class="footer">
+    <h2>Raízes do Nordeste </h2>
+    <p>Sabores nordestinos feitos com carinho.</p>
+    <p>🕒 Seg a Sab: 07h ás 20h</p>
+    <p>📍 Brazlândia - DF</p>
+    <p class="copy">© 2026 Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- BOTÃO DO CARRINHO -->
+<!-- ====================================== -->
+
+<button class="carrinho-btn"
+onclick="toggleCarrinho()">
+
+🛒
+
+<span class="contador" id="contador">
+0
+</span>
+
+</button>
+
+
+
+<!-- ====================================== -->
+<!-- CARRINHO -->
+<!-- ====================================== -->
+
+<div class="carrinho" id="carrinho">
+
+  <div class="topo">
+
+    <h2>Seu Carrinho</h2>
+
+    <button class="fechar"
+onclick="toggleCarrinho()">
+
+  X
+
+</button>
+
+  </div>
+
+  <!-- LISTA DOS PRODUTOS -->
+
+  <div id="lista-carrinho"></div>
+
+ <!-- TOTAL -->
+
+<div class="total-area">
+
+  <h3>
+    Total:
+    R$ <span id="total">0.00</span>
+  </h3>
+
+  <!-- BOTÃO FINALIZAR -->
+
+  <button class="btn-finalizar"
+  onclick="finalizarPedido()">
+
+    Finalizar Pedido
+
+  </button>
+
+</div>
+
+
+
+</body>
+</html>
